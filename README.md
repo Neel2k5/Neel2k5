@@ -47,10 +47,10 @@ js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoCo
 
 | Project | Description | Stack |
 |--------|-------------|-------|
+| **Devups** | 🔒 Private repository — 🟢 Live SaaS course platform actively used by real users. Deployed at https://devupslearning.co.in. Built with a **multi-service, loosely coupled backend architecture**, enabling multiple course providers to plug in their own abstracted backend services that respond on demand. Focused on scalability, modularity, and real-world production SaaS reliability. | Next.js, Zustand, Vercel (Serverless functions, deployment, CRON jobs) MongoDB Atlas|
 | [Maple](https://github.com/Neel2k5/Maple) | Production-style image blogging platform with JWT auth, follow system, personalized feeds, and AWS S3 media storage | React, Express, MongoDB, Docker, AWS S3 |
 | [dailyNIX](https://github.com/Neel2k5/dailyNIX) | 🟢 Live — A daily Linux command learning tool with click-to-copy examples and official docs links. Built for real users to level up their CLI skills one command at a time | Next.js, Supabase |
 | [SLB](https://github.com/Neel2k5/SLB) | A lightweight load balancer in Go using weighted round-robin and a circular linked list — built with modularity and extensibility in mind | Go |
-
 ---
 
 ## 📊 GitHub Stats
